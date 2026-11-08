@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Bulle de Secours</string>
+    <string name="accessibility_service_description">Bulle flottante de secours pour remplacer les boutons physiques (volume, power) et de navigation défaillants. Ne lit aucun contenu de votre écran.</string>
+
+    <!-- Libellés des actions -->
+    <string name="action_home">Accueil</string>
+    <string name="action_back">Retour</string>
+    <string name="action_recents">Récents</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="action_quick_settings">Réglages rapides</string>
+    <string name="action_power_dialog">Menu power</string>
+    <string name="action_restart">Redémarrer (menu power)</string>
+    <string name="action_lock_screen">Verrouiller l\'écran</string>
+    <string name="action_screenshot">Capture d\'écran</string>
+    <string name="action_volume_up">Volume +</string>
+    <string name="action_volume_down">Volume −</string>
+    <string name="action_volume_mute">Muet</string>
+    <string name="action_media_prev">Précédent</string>
+    <string name="action_media_play_pause">Lecture / Pause</string>
+    <string name="action_media_next">Suivant</string>
+    <string name="action_torch">Lampe</string>
+    <string name="action_camera">Caméra</string>
+
+    <!-- Écran de configuration (MainActivity) -->
+    <string name="status_title">État du service</string>
+    <string name="status_active">Service activé</string>
+    <string name="status_inactive">Service désactivé</string>
+    <string name="status_active_desc">La bulle est active et prête à l\'emploi.</string>
+    <string name="status_inactive_desc">Activez le service d\'accessibilité pour afficher la bulle.</string>
+    <string name="btn_open_accessibility">Ouvrir les paramètres d\'accessibilité</string>
+
+    <string name="battery_title">Fiabilité en arrière-plan</string>
+    <string name="btn_battery_optimization">Désactiver l\'optimisation de batterie</string>
+    <string name="battery_desc">Empêche le système de fermer le service lors de la mise en veille prolongée.</string>
+    <string name="motorola_tip">Sur Motorola : ouvrez les applications récentes, touchez l\'icône en haut de l\'application et sélectionnez « Verrouiller » pour garantir sa présence en mémoire.</string>
+
+    <string name="settings_title">Personnalisation de la bulle</string>
+    <string name="bubble_size_label">Taille de la bulle : %1$d dp</string>
+    <string name="bubble_opacity_label">Opacité au repos : %1$d%%</string>
+    <string name="haptic_label">Retour haptique à chaque appui</string>
+    <string name="auto_close_label">Fermer automatiquement le panneau après une action</string>
+
+    <string name="buttons_order_title">Boutons et agencement</string>
+    <string name="buttons_order_subtitle">Activez ou réorganisez les boutons du panneau :</string>
+    <string name="btn_reset_defaults">Réinitialiser l\'ordre et les boutons</string>
+    <string name="action_move_up">Monter</string>
+    <string name="action_move_down">Descendre</string>
+</resources>
