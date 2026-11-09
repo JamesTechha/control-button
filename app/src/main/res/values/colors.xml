@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF9800</color>
+
+    <color name="status_green">#2E7D32</color>
+    <color name="status_green_light">#E8F5E9</color>
+    <color name="status_red">#C62828</color>
+    <color name="status_red_light">#FFEBEE</color>
+
+    <color name="bubble_background">#E6212121</color>
+    <color name="bubble_stroke">#80FFFFFF</color>
+    <color name="bubble_icon_tint">#FFFFFF</color>
+
+    <color name="panel_background">#F21E1E1E</color>
+    <color name="panel_stroke">#33FFFFFF</color>
+    <color name="button_background">#333333</color>
+    <color name="button_pressed">#555555</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="button_icon_tint">#FFFFFF</color>
+
+    <color name="torch_on_tint">#FFD54F</color>
+
+    <color name="window_background">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+</resources>
