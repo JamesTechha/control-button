@@ -3,20 +3,23 @@
     android:id="@+id/panelBackdrop"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#1A000000"
+    android:background="#26000000"
     android:clickable="true"
     android:focusable="true">
 
-    <!-- Card contenant la grille des boutons -->
+    <!-- Dock horizontal moderne affichant 5 boutons avec défilement fluide -->
     <LinearLayout
         android:id="@+id/panelContainer"
-        android:layout_width="320dp"
+        android:layout_width="336dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:background="@drawable/bg_panel"
-        android:elevation="8dp"
+        android:elevation="10dp"
         android:orientation="vertical"
-        android:padding="12dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
         android:clickable="true"
         android:focusable="true">
 
@@ -24,8 +27,11 @@
             android:id="@+id/rvButtons"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:nestedScrollingEnabled="false"
-            android:overScrollMode="never" />
+            android:orientation="horizontal"
+            android:overScrollMode="ifContentScrolls"
+            android:requiresFadingEdge="horizontal"
+            android:fadingEdgeLength="18dp"
+            android:scrollbars="none" />
 
     </LinearLayout>
 

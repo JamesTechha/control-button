@@ -25,7 +25,7 @@ import android.view.animation.DecelerateInterpolator
 import android.widget.FrameLayout
 import android.widget.ImageView
 import androidx.core.content.ContextCompat
-import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.antigravity.rescuebubble.ui.ControlButtonAdapter
 import kotlin.math.hypot
@@ -353,14 +353,27 @@ class BubbleAccessibilityService : AccessibilityService() {
 
         val rvButtons = panelRootView?.findViewById<RecyclerView>(R.id.rvButtons)
         val panelBackdrop = panelRootView?.findViewById<View>(R.id.panelBackdrop)
+        val panelContainer = panelRootView?.findViewById<View>(R.id.panelContainer)
+
+        // Ajuster la position verticale du dock près de la bulle pour un accès immédiat au pouce
+        val containerParams = panelContainer?.layoutParams as? FrameLayout.LayoutParams
+        if (containerParams != null && bubbleParams != null) {
+            val targetY = (bubbleParams!!.y - dpToPx(16)).coerceIn(
+                dpToPx(60),
+                (screenHeight - dpToPx(120)).coerceAtLeast(dpToPx(60))
+            )
+            containerParams.gravity = Gravity.CENTER_HORIZONTAL or Gravity.TOP
+            containerParams.topMargin = targetY
+            panelContainer.layoutParams = containerParams
+        }
 
         // Fermer si clic en dehors du panneau
         panelBackdrop?.setOnClickListener {
             closePanel()
         }
 
-        // Configuration de la grille à 4 colonnes
-        rvButtons?.layoutManager = GridLayoutManager(this, 4)
+        // Configuration du dock horizontal (5 boutons visibles avec défilement fluide)
+        rvButtons?.layoutManager = LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false)
 
         val enabledActions = settingsStore.loadButtonConfigs()
             .filter { it.enabled }

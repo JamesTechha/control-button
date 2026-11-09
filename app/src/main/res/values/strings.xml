@@ -8,8 +8,8 @@
     <string name="action_recents">Récents</string>
     <string name="action_notifications">Notifications</string>
     <string name="action_quick_settings">Réglages rapides</string>
-    <string name="action_power_dialog">Menu power</string>
-    <string name="action_restart">Redémarrer (menu power)</string>
+    <string name="action_power_dialog">Eteindre</string>
+    <string name="action_restart">Redémarrer</string>
     <string name="action_lock_screen">Verrouiller l\'écran</string>
     <string name="action_screenshot">Capture d\'écran</string>
     <string name="action_volume_up">Volume +</string>
@@ -32,7 +32,7 @@
     <string name="battery_title">Fiabilité en arrière-plan</string>
     <string name="btn_battery_optimization">Désactiver l\'optimisation de batterie</string>
     <string name="battery_desc">Empêche le système de fermer le service lors de la mise en veille prolongée.</string>
-    <string name="motorola_tip">Sur Motorola : ouvrez les applications récentes, touchez l\'icône en haut de l\'application et sélectionnez « Verrouiller » pour garantir sa présence en mémoire.</string>
+    <string name="motorola_tip">Disponible sur Motorola</string>
 
     <string name="settings_title">Personnalisation de la bulle</string>
     <string name="bubble_size_label">Taille de la bulle : %1$d dp</string>
